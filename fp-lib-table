@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name tandy_sound)(type KiCad)(uri "$(KIPRJMOD)/tandy_sound.pretty")(options "")(descr ""))
+  (lib (name modules)(type KiCad)(uri "C:/Program Files/KiCad5/share/kicad/modules")(options "")(descr ""))
+)
